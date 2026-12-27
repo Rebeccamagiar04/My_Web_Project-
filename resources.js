@@ -451,34 +451,59 @@ listenForNotifications();
 
     const scholarshipDeadlines = [
         {
-            date: "2026-11-30",
-            name: "Berea College — Undergraduate",
-            url: "scholarship-details.html?id=berea-college"
-        },
-        {
-            date: "2026-11-30",
-            name: "African Leadership University — Mastercard Foundation",
-            url: "scholarship-details.html?id=alu-mastercard"
-        },
-        {
-            date: "2026-11-30",
-            name: "University of Toronto Scholars and Students at Risk Award Program",
-            url: "scholarship-details.html?id=toronto-at-risk"
-        },
-        {
             date: "2026-12-31",
-            name: "United World Colleges",
-            url: "scholarship-details.html?id=uwc"
+            name: "United World Colleges — Kenya Entry 2027",
+            url: "uwc.html"
         },
         {
-            date: "2027-01-20",
-            name: "Chinese Government Scholarships",
-            url: "scholarship-details.html?id=chinese-government-scholarship"
+            date: "2027-01-05",
+            name: "Bowdoin College — Regular Decision",
+            url: "bowdoin.html"
         },
         {
-            date: "2027-01-31",
-            name: "EARTH University — Mastercard Foundation",
-            url: "scholarship-details.html?id=earth-mastercard"
+            date: "2027-01-07",
+            name: "University of the People — January 2027 Term",
+            url: "uopeople.html"
+        },
+        {
+            date: "2027-01-13",
+            name: "Lancaster University — 2027 Undergraduate Entry",
+            url: "lancaster-regional-2027.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "African Leadership Academy — Regular Decision",
+            url: "ala-sa.html"
+        },
+        {
+            date: "2027-01-17",
+            name: "University of Global Health Equity — MBBS-MGHD Class of 2033",
+            url: "ughe.html"
+        },
+        {
+            date: "2027-02-25",
+            name: "Manchester Global Futures — Undergraduate Round 1",
+            url: "uman.html"
+        },
+        {
+            date: "2027-04-01",
+            name: "AUC Mastercard Foundation — Fall 2027 Admission Priority",
+            url: "auc.html"
+        },
+        {
+            date: "2027-04-08",
+            name: "Manchester Global Futures — Undergraduate Round 2",
+            url: "uman.html"
+        },
+        {
+            date: "2027-04-20",
+            name: "Manchester Global Futures — Master's Awards",
+            url: "uman.html"
+        },
+        {
+            date: "2027-05-06",
+            name: "AUC Mastercard Foundation — Scholarship Application Priority",
+            url: "auc.html"
         }
     ];
 
@@ -836,7 +861,18 @@ function updateCountdowns() {
 
     countdowns.forEach(countdown => {
 
-        const deadline = new Date(countdown.dataset.deadline).getTime();
+        const deadlineValue = countdown.dataset.deadline;
+        let deadlineDate;
+
+        // Date-only entries count down through the end of the displayed local date.
+        if (/^\d{4}-\d{2}-\d{2}$/.test(deadlineValue)) {
+            const [year, month, day] = deadlineValue.split("-").map(Number);
+            deadlineDate = new Date(year, month - 1, day, 23, 59, 59);
+        } else {
+            deadlineDate = new Date(deadlineValue);
+        }
+
+        const deadline = deadlineDate.getTime();
         const now = new Date().getTime();
 
         const difference = deadline - now;
