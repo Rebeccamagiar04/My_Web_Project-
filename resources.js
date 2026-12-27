@@ -865,7 +865,7 @@ function updateCountdowns() {
         let deadlineDate;
 
         // Date-only entries count down through the end of the displayed local date.
-        if (/^\\d{4}-\\d{2}-\\d{2}$/.test(deadlineValue)) {
+        if (/^\d{4}-\d{2}-\d{2}$/.test(deadlineValue)) {
             const [year, month, day] = deadlineValue.split("-").map(Number);
             deadlineDate = new Date(year, month - 1, day, 23, 59, 59);
         } else {
