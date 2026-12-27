@@ -504,6 +504,91 @@ listenForNotifications();
             date: "2027-05-06",
             name: "AUC Mastercard Foundation — Scholarship Application Priority",
             url: "auc.html"
+        },
+        {
+            date: "2027-01-01",
+            name: "Princeton University — Regular Decision application",
+            url: "princeton-financial-aid.html"
+        },
+        {
+            date: "2027-01-01",
+            name: "Macalester College — Early Decision II",
+            url: "macalester-financial-aid.html"
+        },
+        {
+            date: "2027-01-04",
+            name: "University of Notre Dame — Regular Decision",
+            url: "notre-dame-financial-aid.html"
+        },
+        {
+            date: "2027-01-05",
+            name: "Amherst College — Regular Decision",
+            url: "amherst-financial-aid.html"
+        },
+        {
+            date: "2027-01-05",
+            name: "NYU Abu Dhabi — Regular Decision",
+            url: "nyu-abu-dhabi-financial-aid.html"
+        },
+        {
+            date: "2027-01-13",
+            name: "Sciences Po — Émile Boutmy Undergraduate Scholarship",
+            url: "g-mcmillan.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Macalester College — Regular Decision",
+            url: "macalester-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Wesleyan University — Regular Decision",
+            url: "wesleyan-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Grinnell College — Regular Decision",
+            url: "grinnell-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Kenyon College — Regular Decision",
+            url: "kenyon-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Lafayette College — Regular Decision",
+            url: "lafayette-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Amherst College — International Financial Aid",
+            url: "amherst-financial-aid.html"
+        },
+        {
+            date: "2027-01-15",
+            name: "Notre Dame — Financial Aid Priority Date",
+            url: "notre-dame-financial-aid.html"
+        },
+        {
+            date: "2027-01-26",
+            name: "Reach Oxford Scholarship — 2027 Entry",
+            url: "reach-oxford.html"
+        },
+        {
+            date: "2027-02-01",
+            name: "Princeton University — Financial Aid Application",
+            url: "princeton-financial-aid.html"
+        },
+        {
+            date: "2027-02-01",
+            name: "NYU Abu Dhabi — Financial Aid Application",
+            url: "nyu-abu-dhabi-financial-aid.html"
+        },
+        {
+            date: "2027-04-02",
+            name: "Cardiff University — Undergraduate International Excellence Scholarship",
+            url: "cardiff-international-excellence-2027.html"
         }
     ];
 
