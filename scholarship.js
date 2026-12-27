@@ -622,9 +622,12 @@ document.addEventListener("DOMContentLoaded", () => {
         const link = event.target.closest("a");
 
         if (!link) return;
-        if (!(link.getAttribute("href") || "").includes("scholarship-details.html")) return;
-
         const card = link.closest(".scholarship-card");
+        if (!card) return;
+
+        const href = link.getAttribute("href") || "";
+        if (!/^[^?#]+\.html(?:[?#].*)?$/i.test(href)) return;
+        if (href === "scholarship.html") return;
 
         const state = {
             pageUrl: window.location.pathname + window.location.search,
