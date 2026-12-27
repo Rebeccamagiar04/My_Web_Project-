@@ -828,6 +828,35 @@ line-height: 1.6;
   color: #8E671E;
 }
 
+.prioritised-remove {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid #E7CACA;
+  border-radius: 50%;
+  background: #FFF7F7;
+  color: #A33A3A;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.prioritised-remove:hover {
+  background: #A33A3A;
+  border-color: #A33A3A;
+  color: #FFFFFF;
+}
+
+.prioritised-remove:focus-visible {
+  outline: 3px solid #B88728;
+  outline-offset: 2px;
+}
+
 @media (max-width: 600px) {
   #prioritised-list {
     max-height: 240px;
