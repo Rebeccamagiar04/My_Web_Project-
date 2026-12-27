@@ -873,8 +873,20 @@ function initialisePriorityFeature() {
             info.appendChild(description);
         }
 
+        const removeButton = document.createElement("button");
+        removeButton.type = "button";
+        removeButton.className = "prioritised-remove";
+        removeButton.dataset.priorityId = card.id;
+        removeButton.textContent = "×";
+        removeButton.setAttribute(
+            "aria-label",
+            `Remove ${getScholarshipName(card)} from prioritised opportunities`
+        );
+        removeButton.title = "Remove from prioritised opportunities";
+
         item.appendChild(info);
         item.appendChild(viewLink);
+        item.appendChild(removeButton);
 
         return item;
     }
@@ -910,6 +922,25 @@ function initialisePriorityFeature() {
 
     // HANDLE STAR CLICKS
     document.addEventListener("click", function(event) {
+
+        // Allow removal directly from the compact prioritised box.
+        const removeButton = event.target.closest(".prioritised-remove");
+
+        if (removeButton) {
+            event.preventDefault();
+            event.stopPropagation();
+
+            const priorityId = removeButton.dataset.priorityId;
+
+            prioritisedIds = prioritisedIds.filter(
+                id => id !== priorityId
+            );
+
+            savePrioritised();
+            updateStars();
+            renderPrioritised();
+            return;
+        }
 
         const button = event.target.closest(".priority-star");
 
